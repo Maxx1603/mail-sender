@@ -1,0 +1,14 @@
+# Python
+backend/venv/
+
+# Uploaded resumes
+backend/resumes/
+
+# Node modules
+frontend/node_modules/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
